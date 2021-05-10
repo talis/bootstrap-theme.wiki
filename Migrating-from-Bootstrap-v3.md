@@ -21,5 +21,5 @@ Gone (or merged?) with the 'Badges' component.
 It's just a container with a coloured background and some padding, but we've provided `.well` 
 
 ## Buttons
-- Bootstrap v5 provides a new button variant: `btn-outline-[modifier]`. The Talis theme uses this as the base for `.btn-default`.
+- Bootstrap v5 provides a new button variant: `btn-outline-[modifier]`. For more control, the Talis theme uses the `button-variant()` mixin as the base for `.btn-default|success|warning|info|link`, while the equivalent `.btn-outline-` states extend `.btn-default` class.
 - New modifiers include `light` and `dark`. These have yet to be integrated. 
