@@ -7,3 +7,19 @@ The following Bootstrap v3 components no longer exist, but we have included them
 - `.btn-xs`
 - `.well`
 - `.pager`
+
+## Page header
+No longer provided, but not particularly difficult to provide the styles for
+
+## Form group
+The Bootstrap team have retired this in favour of wrapping `<label>` and `<input>` in a `<div>` with a utility class like `.mb5`. For the sake of consistency, we provide `.form-group` class with a standardised margin.
+
+## Labels
+Gone (or merged?) with the 'Badges' component.
+
+## Well
+It's just a container with a coloured background and some padding, but we've provided `.well` 
+
+## Buttons
+- Bootstrap v5 provides a new button variant: `btn-outline-[modifier]`. The Talis theme uses this as the base for `.btn-default`.
+- New modifiers include `light` and `dark`. These have yet to be integrated. 
